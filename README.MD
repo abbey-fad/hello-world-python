@@ -3,7 +3,7 @@ This software is a simple “Hello World” program written in Python. When run,
 
 The purpose of creating this software is to practice building a personal software portfolio, learn proper version control workflows with Git and GitHub, and develop habits for documenting and sharing code professionally.
 
-[Software Demo Video](PASTE_YOUR_YOUTUBE_LINK_HERE)
+[Software Demo Video] https://youtu.be/4tL_VK7XT_s
 
 # Development Environment
 - Visual Studio Code as the code editor
